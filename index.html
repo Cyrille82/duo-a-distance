@@ -596,6 +596,7 @@ function lobby(err){
  <button class="big" id="mk">Course à deux en ligne</button>
  <div class="box"><h2>Rejoindre ton amour</h2><div class="grid2"><input id="jcode" maxlength="4" placeholder="CODE" autocomplete="off"><button class="pinkb" id="jn">Rejoindre</button></div></div>
  <button class="ghost" id="so">S'entraîner seul</button>
+ <a class="big pinkb" href="plateau.html" style="display:grid;place-items:center;text-decoration:none;color:#fff;border-radius:14px;font-weight:800">Petits chevaux de l'amour, tir à la corde et duel de réflexes</a>
  <ul class="rules"><li>Joystick à gauche pour marcher, glisser à droite pour tourner la caméra.</li><li>Une voiture vous percute : −3 cœurs.</li><li>Rejoignez-vous pour le bouton Bisou (une fois toutes les 20 s).</li></ul>`;
  const nm=()=>{myName=$('#nm').value.trim().slice(0,14);try{localStorage.setItem('duo-name',myName)}catch(e){}};
  const noPeer=()=>typeof Peer==='undefined'&&(lobby('La connexion en ligne n\'a pas pu se charger. Vérifie internet et recharge la page.'),true);

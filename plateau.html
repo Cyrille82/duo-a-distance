@@ -362,7 +362,8 @@ function lobby(err){
  <div class="box"><label class="hint" for="nm" style="margin:0 0 6px;display:block">Ton prénom</label><input id="nm" maxlength="14" value="${esc(myName)}" placeholder="Ton prénom"></div>
  <button class="big" id="mk">Créer une partie</button>
  <div class="box"><h2>Rejoindre une partie</h2><div class="grid2"><input id="jcode" maxlength="4" placeholder="CODE" autocomplete="off"><button class="pinkb" id="jn">Rejoindre</button></div>
- <p class="hint">L'un crée la partie, l'autre tape le code reçu. Lancez l'appel vidéo à côté.</p></div>`;
+ <p class="hint">L'un crée la partie, l'autre tape le code reçu. Lancez l'appel vidéo à côté.</p></div>
+ <a class="ghost" href="index.html" style="display:grid;place-items:center;min-height:48px;border-radius:14px;color:#eef3ff;text-decoration:none;font-weight:800">Retour au jeu 3D · Notre histoire</a>`;
  const nm=()=>{myName=$('#nm').value.trim().slice(0,14);try{localStorage.setItem('duo-name',myName)}catch(e){}};
  $('#mk').onclick=()=>{nm();if(typeof Peer==='undefined')return lobby('La connexion n\'a pas pu se charger. Vérifie internet et recharge la page.');host()};
  $('#jn').onclick=()=>{nm();if(typeof Peer==='undefined')return lobby('La connexion n\'a pas pu se charger. Vérifie internet et recharge la page.');join($('#jcode').value)};
